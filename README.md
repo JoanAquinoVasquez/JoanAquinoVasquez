@@ -2,7 +2,7 @@
   
 # 👋 ¡Hola! Soy Joan Aquino 👨‍💻
 
-💻 **Bachiller en Ingeniería de Sistemas** con más de **3 años de experiencia** en desarrollo de software. Me especializo en la creación de soluciones innovadoras, optimización de procesos y adopción de tecnologías emergentes en entornos dinámicos.
+💻 *Ingeniero de Sistemas** con más de **3 años de experiencia** en desarrollo de software. Me especializo en la creación de soluciones innovadoras, optimización de procesos y adopción de tecnologías emergentes en entornos dinámicos.
 
 🚀 **Apasionado por la tecnología y la resolución de problemas**, siempre estoy aprendiendo y mejorando mis habilidades en:
 
