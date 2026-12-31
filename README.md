@@ -107,9 +107,8 @@ Credenciales del programa [OpenAI Certified](https://openai.com/business/plugins
 
 ## 📊 Actividad en GitHub
 
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&show_icons=true)
-
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&layout=compact)
+<img src="./github-stats.svg" alt="Resumen de GitHub" width="440">
+<img src="./languages.svg" alt="Lenguajes por repositorio" width="440">
 
 *Gracias por visitar mi perfil.*
 
