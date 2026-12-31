@@ -69,11 +69,37 @@ Bot con arquitectura RAG y Google Gemini API para responder consultas a partir d
 
 ## 🎓 Formación y certificaciones
 
-- Bachiller en Ingeniería de Sistemas · UNPRG.
-- Microsoft Certified: Azure AI Fundamentals (AI-901).
-- GitHub Certified: GitHub Copilot (GH-300).
-- Formación en OpenAI APIs, Codex y soluciones con ChatGPT.
+- Ingeniero de Sistemas · Universidad Nacional Pedro Ruiz Gallo (UNPRG).
+- [Claude Certified Architect - Professional](https://www.credly.com/badges/6a85695c-c7b2-44c4-92fc-c0bfbc7dfd27) · Anthropic (2026).
+- [Claude Certified Developer - Professional](https://www.credly.com/go/QVQKCCQn) · Anthropic (2026).
+- [Claude Certified Developer - Foundations](https://www.credly.com/badges/8c1174b4-462e-417e-9921-932a9b5f4844) · Anthropic (2026).
+- [Microsoft Certified: Azure AI Fundamentals (AI-901)](https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/).
+- [GitHub Copilot (GH-300)](https://learn.microsoft.com/en-us/credentials/certifications/github-copilot/).
 - Data Engineering with AWS · NinjaData.
+
+### OpenAI
+
+Credenciales del programa [OpenAI Certified](https://openai.com/business/plugins/openai-certified/). Los enlaces de Microsoft y OpenAI llevan a información oficial del programa.
+
+- [ChatGPT Deployment Practitioner](https://openai.com/business/plugins/openai-certified/)
+- [ChatGPT Solutions Practitioner](https://openai.com/business/plugins/openai-certified/)
+- API Deployment Practitioner
+- Codex Deployment Practitioner
+- Codex Solutions Practitioner
+- OpenAI Consultative Solutions Practitioner
+- OpenAI Cyber Deployment Practitioner
+- OpenAI Foundational Knowledge
+- OpenAI Technical Practitioner
+
+### Formación complementaria
+
+- Oracle Next Education / Alura Latam · Programa G6, IA generativa y SQL con MySQL.
+- UNI PIT Virtual · Cloud Computing (AWS, Azure y GCP), LLMs, modelamiento de datos con IA, automatización de negocios con IA y gestión de proyectos con Scrum.
+- UNI PIT Virtual · ISO 27001 y ciberseguridad.
+- Cisco Networking Academy · Introduction to Cybersecurity.
+- Big School · Desarrollo de software con IA.
+- Cursos de backend, JavaScript y transformación digital.
+- UNPRG · Computación, elaboración de artículos científicos e inglés intermedio (B1+).
 
 ---
 
