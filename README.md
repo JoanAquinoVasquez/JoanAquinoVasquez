@@ -1,89 +1,90 @@
 <div align="center">
-  
-# 👋 ¡Hola! Soy Joan Aquino 👨‍💻
 
-💻 **Ingeniero de Sistemas** con más de **3 años de experiencia** en desarrollo de software. Me especializo en la creación de soluciones innovadoras, optimización de procesos y adopción de tecnologías emergentes en entornos dinámicos.
+# 👋 ¡Hola! Soy Joan Aquino
 
-🚀 **Apasionado por la tecnología y la resolución de problemas**, siempre estoy aprendiendo y mejorando mis habilidades en:
+### QA Automation Engineer · Full Stack Developer · AI Solutions
 
-<div align="center">
-  <p style="text-align: center;">
-    🏭 Desarrollo web y arquitecturas de software <br>
-    ☁ Computación en la nube <br>
-    🤖 Inteligencia artificial y análisis de datos <br>
-    📊 Optimización de procesos y DevOps
-  </p>
-</div>
+Ingeniero de software en Chiclayo, Perú. Desarrollo aplicaciones web, automatizo pruebas e integro soluciones de IA generativa.
 
-🔍 **Me encanta explorar nuevas tecnologías y contribuir a proyectos de código abierto**. Puedes encontrarme experimentando con frameworks modernos, mejorando el rendimiento de aplicaciones o compartiendo conocimientos en la comunidad tech.
-
-🌱 **Siempre en busca de nuevos retos y oportunidades para crecer.**
----
-## 📧 Conéctate conmigo
-
-<div style="display: flex; gap: 10px;">
-  <a href="https://www.linkedin.com/in/joan-aquino/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:joan.aquino.vasquez@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-</div>
-
----
-## 🌐 Socials:
-<div align="center">
-  
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/joan_aquino) [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/JoanAquinoVasquez) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/joan_aquinovasquez/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joan-aquino/)
+[![Correo](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joan.aquino.vasquez@gmail.com)
 
 </div>
 
 ---
 
-### Lenguajes:
+## 🚀 Sobre mí
 
-[![My Skills](https://skillicons.dev/icons?i=php,py,java,js,css&perline=5)](https://skillicons.dev)
+Tengo más de **3 años de experiencia** en desarrollo de software y aseguramiento de calidad. Actualmente trabajo como **QA Automation Engineer en NTT DATA**, para el cliente Izipay, automatizando pruebas de flujos transaccionales y pasarelas de pago.
 
-### Habilidades:
+Anteriormente desarrollé sistemas de admisión, contabilidad y planillas en la **Universidad Nacional Pedro Ruiz Gallo (UNPRG)**. También implementé un asistente virtual con Google Gemini y arquitectura RAG para atención por web y WhatsApp.
 
-[![My Skills](https://skillicons.dev/icons?i=git,github&perline=9)](https://skillicons.dev)
-
-### Software y herramientas:
-
-[![My Skills](https://skillicons.dev/icons?i=vscode,figma,postman&perline=5)](https://skillicons.dev)
-
-### Front-end
-
-[![Front-end Skills](https://skillicons.dev/icons?i=html,tailwind,bootstrap,react,js,vite&perline=6)](https://skillicons.dev)
-
-### Back-end
-
-[![Back-end Skills](https://skillicons.dev/icons?i=laravel,mysql,aws,gcp,azure,git,docker,linux,php,py,flask,postgres&perline=6)](https://skillicons.dev)
-
-## 💻 Tech Stack:
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+- 🧪 Automatización de pruebas E2E, regresión y API con Selenium, Java, Maven y Cypress.
+- 🌐 Desarrollo Full Stack con Laravel, React y APIs REST.
+- 🤖 IA generativa, RAG, Google Gemini API y aplicaciones con Python.
+- ⚙️ CI/CD con GitHub Actions, Docker y trabajo ágil con Scrum.
 
 ---
 
-## 🏆 GitHub Stats:
+## 🛠️ Tecnologías
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false)
-<br/>
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=JoanAquinoVasquez&theme=tokyonight&hide_border=true)
-<br/>
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-</div>
+| Área | Herramientas |
+| --- | --- |
+| QA Automation | Selenium WebDriver, Java, Maven, Cypress, Postman, JMeter |
+| Backend | PHP, Laravel, Java, Spring Boot, Python, Flask |
+| Frontend | React, Next.js, TypeScript, JavaScript, HTML, CSS, Blade |
+| IA y datos | Google Gemini API, OpenAI API, RAG, TensorFlow |
+| Bases de datos | MySQL, PostgreSQL, SQL Server |
+| Cloud y DevOps | AWS, Google Cloud, Docker, Linux, GitHub Actions |
 
 ---
 
-## 🏆 GitHub Trophies
+## 📌 Proyectos destacados
+
+### Sistema de Admisión EPG
+
+Plataforma para gestionar la admisión de posgrado de la UNPRG, con más de 590 postulantes y 44 programas académicos. Desarrollada con Laravel y React.
+
+[API](https://github.com/JoanAquinoVasquez/api-admision) · [Aplicación](https://github.com/JoanAquinoVasquez/app-admision) · [Sitio institucional](https://epgunprg.edu.pe/admision-epg/)
+
+### SISCON · Sistema de Contabilidad
+
+Sistema institucional para gestionar expedientes, pagos y reportes financieros. Laravel, React, MySQL y Docker.
+
+[Repositorio](https://github.com/JoanAquinoVasquez/SISCON) · [Sitio institucional](https://epgunprg.edu.pe/siscon/)
+
+### MuchIQ · Planificador turístico
+
+Plataforma web y móvil que genera itinerarios personalizados con IA y geolocalización.
+
+[Proyecto](https://github.com/JoanAquinoVasquez/MuchIQ) · [Backend](https://github.com/JoanAquinoVasquez/api-muchIQ) · [App](https://github.com/JoanAquinoVasquez/muchIQ-app)
+
+### Asistente de WhatsApp con IA
+
+Bot con arquitectura RAG y Google Gemini API para responder consultas a partir de una base de conocimiento.
+
+[Repositorio](https://github.com/JoanAquinoVasquez/whatsapp-bot-baileys)
+
+---
+
+## 🎓 Formación y certificaciones
+
+- Bachiller en Ingeniería de Sistemas · UNPRG.
+- Microsoft Certified: Azure AI Fundamentals (AI-901).
+- GitHub Certified: GitHub Copilot (GH-300).
+- Formación en OpenAI APIs, Codex y soluciones con ChatGPT.
+- Data Engineering with AWS · NinjaData.
+
+---
 
 <div align="center">
-  
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=JoanAquinoVasquez&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+## 📊 Actividad en GitHub
+
+![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&show_icons=true)
+
+![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=JoanAquinoVasquez&theme=tokyonight&hide_border=true&layout=compact)
+
+*Gracias por visitar mi perfil.*
 
 </div>
