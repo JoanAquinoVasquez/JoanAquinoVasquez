@@ -4,7 +4,7 @@
 
 ### QA Automation Engineer · Full Stack Developer · AI Solutions
 
-Ingeniero de software en Chiclayo, Perú. Desarrollo aplicaciones web, automatizo pruebas e integro soluciones de IA generativa.
+Ingeniero de Sistemas en Chiclayo, Perú. Desarrollo aplicaciones web, automatizo pruebas e integro soluciones de IA generativa.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joan-aquino/)
 [![Correo](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joan.aquino.vasquez@gmail.com)
